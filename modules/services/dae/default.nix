@@ -6,7 +6,7 @@
   services = {
     dae = {
       enable = true;
-      configFile = ./config.dae;
+      configFile = "/etc/nixos/modules/services/dae/config.dae";
     };
   };
 }

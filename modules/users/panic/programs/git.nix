@@ -17,7 +17,7 @@
         conflictstyle = "diff3";
       };
       user = {
-        email = "pan0xc@foxmail.com";
+        email = "panc0x@proton.me";
         name = "Chen Pan";
       };
     };

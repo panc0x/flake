@@ -6,6 +6,7 @@
 {
   imports = [
     ./shell
+    ./developments
     ./direnv.nix
     ./fontconfig
     ./firefox
@@ -15,9 +16,6 @@
     ./git.nix
     ./helix.nix
   ];
-
-  programs = {
-  };
 
   hjem.users.panic = {
     packages = with pkgs; [

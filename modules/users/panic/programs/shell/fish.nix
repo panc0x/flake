@@ -12,7 +12,15 @@
     enable = true;
 
     earlyConfigFiles = {
-      set-path = "fish_add_path $XDG_DATA_HOME/go/bin $XDG_DATA_HOME/cargo/bin";
+      go = ''
+        set -x GOPATH $XDG_DATA_HOME/go
+        set -x PATH $GOPATH/bin $PATH
+      '';
+      
+      rust = ''
+        set -x CARGO_HOME $XDG_DATA_HOME/cargo
+        set -x PATH $CARGO_HOME/bin $PATH
+      '';
     };
 
     functions = {

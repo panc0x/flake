@@ -18,4 +18,6 @@
   };
 
   hjem.users.panic.enable = true;
+
+  xdg.directories.enable = true;
 }

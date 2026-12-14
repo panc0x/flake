@@ -6,7 +6,6 @@
 {
   imports = [
     ./shell
-    ./developments
     ./direnv.nix
     ./fontconfig
     ./firefox

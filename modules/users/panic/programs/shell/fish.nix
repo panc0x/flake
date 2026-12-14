@@ -11,6 +11,10 @@
   hjem.users.panic.rum.programs.fish = {
     enable = true;
 
+    earlyConfigFiles = {
+      set-path = "fish_add_path $XDG_DATA_HOME/go/bin $XDG_DATA_HOME/cargo/bin";
+    };
+
     functions = {
       fish_greeting = pkgs.writers.writeFish "fish_greeting.fish" ''
         function fish_greeting

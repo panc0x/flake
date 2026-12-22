@@ -22,6 +22,7 @@
       celluloid
       fractal
       gnome-extension-manager
+      planify
       qq
       resources
       rufin

@@ -19,6 +19,7 @@
   hjem.users.panic = {
     packages = with pkgs; [
       # app
+      android-studio
       celluloid
       fractal
       gnome-extension-manager
@@ -28,7 +29,6 @@
       rufin
 
       # cmd
-      fastfetch
       go-musicfox
     ];
   };

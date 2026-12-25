@@ -21,6 +21,17 @@
         set -x CARGO_HOME $XDG_DATA_HOME/cargo
         set -x PATH $CARGO_HOME/bin $PATH
       '';
+
+      shit = ''
+        # gradle
+        set -x GRADLE_USER_HOME $XDG_DATA_HOME/gradle
+
+        # ~/.nv
+        set -x CUDA_CACHE_PATH "$XDG_CACHE_HOME"/nv
+
+        # ~/.java/.userPrefs
+        set -x _JAVA_OPTIONS "-Djava.util.prefs.userRoot=$XDG_CONFIG_HOME/java"
+      '';
     };
 
     functions = {
